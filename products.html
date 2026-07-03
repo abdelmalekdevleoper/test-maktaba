@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="جميع منتجات المكتبة العصرية - كتب، دفاتر، أقلام، حقائب وأكثر">
+  <title>المنتجات | المكتبة العصرية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="./src/style.css">
+  <script src="/src/products.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="./index.html" class="logo">
+      <span class="logo-icon">📚</span>
+      <span>المكتبة العصرية</span>
+    </a>
+    <button class="hamburger" aria-label="قائمة التنقل">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="./index.html">الرئيسية</a></li>
+      <li><a href="./index.html#about">خدماتنا</a></li>
+      <li><a href="./products.html" class="active">المنتجات</a></li>
+      <li><a href="./index.html#contact">تواصل معنا</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <h1>🛍️ جميع المنتجات</h1>
+  <p>تصفح مجموعتنا الكاملة من الأدوات المدرسية والمكتبية</p>
+</div>
+
+<!-- SEARCH & FILTER BAR -->
+<div class="search-filter-bar">
+  <div class="search-filter-inner">
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="search" id="search-input" placeholder="ابحث عن منتج..." autocomplete="off">
+    </div>
+    <div class="filter-tabs" id="filter-tabs">
+      <!-- Rendered by products.js -->
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTS GRID -->
+<main class="products-page-main">
+  <div class="results-count" id="results-count">جاري التحميل...</div>
+  <div class="products-grid" id="products-grid">
+    <div class="empty-state">
+      <span class="empty-state-icon">⏳</span>
+      <h3>جاري تحميل المنتجات...</h3>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="./index.html" class="logo"><span class="logo-icon">📚</span><span>المكتبة العصرية</span></a>
+      <p style="margin-top:14px">وجهتكم الأولى للأدوات المدرسية والمكتبية عالية الجودة بأسعار تناسب الجميع.</p>
+    </div>
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="./index.html">الرئيسية</a></li>
+        <li><a href="./index.html#about">خدماتنا</a></li>
+        <li><a href="./products.html">المنتجات</a></li>
+        <li><a href="./index.html#contact">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>فئات المنتجات</h4>
+      <ul class="footer-links">
+        <li><a href="#">كتب</a></li>
+        <li><a href="#">دفاتر وأقلام</a></li>
+        <li><a href="#">حقائب ومحافظ</a></li>
+        <li><a href="#">آلات حاسبة</a></li>
+        <li><a href="#">خدمات الطباعة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 المكتبة العصرية — جميع الحقوق محفوظة</span>
+    <span>صُنع بـ ❤️ في المغرب</span>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>تفاصيل المنتج</h3>
+      <button class="modal-close" onclick="closeProductModal()" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body"></div>
+  </div>
+</div>
+
+<script type="module" src="./src/script.js"></script>
+<script type="module" src="./src/products.js"></script>
+</body>
+</html>
